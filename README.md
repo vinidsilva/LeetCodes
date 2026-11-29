@@ -110,6 +110,7 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0226-invert-binary-tree) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/Vin1sz/LeetCodes/tree/master/0515-find-largest-value-in-each-tree-row) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -117,6 +118,7 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 | [0100-same-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0226-invert-binary-tree) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/Vin1sz/LeetCodes/tree/master/0515-find-largest-value-in-each-tree-row) |
 ## Binary Tree
 |  |
 | ------- |
@@ -125,11 +127,13 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0226-invert-binary-tree) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/Vin1sz/LeetCodes/tree/master/0515-find-largest-value-in-each-tree-row) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0226-invert-binary-tree) |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/Vin1sz/LeetCodes/tree/master/0515-find-largest-value-in-each-tree-row) |
 ## Binary Search Tree
 |  |
 | ------- |
