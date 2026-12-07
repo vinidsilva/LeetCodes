@@ -21,6 +21,7 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 | [0053-maximum-subarray](https://github.com/Vin1sz/LeetCodes/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Vin1sz/LeetCodes/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0179-largest-number](https://github.com/Vin1sz/LeetCodes/tree/master/0179-largest-number) |
 ## Math
 |  |
 | ------- |
@@ -44,6 +45,7 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vin1sz/LeetCodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/Vin1sz/LeetCodes/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Vin1sz/LeetCodes/tree/master/0058-length-of-last-word) |
+| [0179-largest-number](https://github.com/Vin1sz/LeetCodes/tree/master/0179-largest-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -138,4 +140,12 @@ This repository contains my solutions and optimizations for **LeetCode** problem
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vin1sz/LeetCodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/Vin1sz/LeetCodes/tree/master/0179-largest-number) |
+## Sorting
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/Vin1sz/LeetCodes/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
